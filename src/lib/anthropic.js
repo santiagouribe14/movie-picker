@@ -1,4 +1,12 @@
 /**
+ * Reads the Anthropic API key from localStorage.
+ * @returns {string|null}
+ */
+export function getApiKey() {
+  return localStorage.getItem('anthropic_api_key')
+}
+
+/**
  * Sends a prompt to the Anthropic API via a server-side proxy.
  * Direct browser calls to the Anthropic API are not supported due to CORS
  * and key exposure. Route requests through your own backend or an edge function.
